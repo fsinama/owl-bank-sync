@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="owl-bank-sync" width="100%"></p>
+
 # owl-bank-sync
 
 [![CI](https://github.com/fsinama/owl-bank-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/fsinama/owl-bank-sync/actions/workflows/ci.yml)
