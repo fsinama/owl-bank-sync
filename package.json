@@ -1,0 +1,53 @@
+{
+  "name": "owl-bank-sync",
+  "version": "0.1.0",
+  "description": "Pull booked bank operations from an open-banking aggregator (Enable Banking, GoCardless) as integer cents, from a library, a command line or an HTTP API ready for n8n.",
+  "license": "MIT",
+  "author": "Florian Sinama",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsinama/owl-bank-sync.git"
+  },
+  "keywords": [
+    "open-banking",
+    "psd2",
+    "enable-banking",
+    "gocardless",
+    "bank-account-data",
+    "n8n",
+    "cli"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "owl-bank-sync": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "n8n",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "lint": "biome check . && tsc -p tsconfig.json",
+    "format": "biome check --write .",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2"
+  }
+}
